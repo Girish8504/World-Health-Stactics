@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - Global Health Statistics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar-sticky">
+        <div class="max-w-7xl mx-auto px-4 h-16 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 text-blue-600 font-bold text-xl">
+                <i data-lucide="activity"></i> <span>HealthStats</span>
+            </a>
+            <div class="hidden md:flex space-x-8 font-medium text-sm">
+                <a href="index.html" class="nav-link">Dashboard</a>
+                <a href="reports.html" class="nav-link">Reports</a>
+                <a href="analytics.html" class="nav-link">Analytics</a>
+                <a href="settings.html" class="nav-link active" style="color: #2563eb;">Settings</a>
+            </div>
+            <div class="w-24"></div> </div>
+    </nav>
+
+    <main class="max-w-2xl mx-auto px-4 py-8">
+        <h1 class="text-3xl font-bold text-slate-800 mb-8">Settings</h1>
+        
+        <div class="card space-y-6">
+            <div class="flex items-center justify-between pb-4 border-b">
+                <div>
+                    <h3 class="font-bold">Dark Mode</h3>
+                    <p class="text-sm text-slate-500">Enable dark theme for dashboard</p>
+                </div>
+                <button class="bg-slate-200 w-12 h-6 rounded-full relative p-1 cursor-pointer">
+                    <div class="bg-white w-4 h-4 rounded-full shadow-sm"></div>
+                </button>
+            </div>
+
+            <div class="flex items-center justify-between pb-4 border-b">
+                <div>
+                    <h3 class="font-bold">Email Notifications</h3>
+                    <p class="text-sm text-slate-500">Receive weekly health digests</p>
+                </div>
+                <button class="bg-blue-600 w-12 h-6 rounded-full relative p-1 cursor-pointer">
+                    <div class="bg-white w-4 h-4 rounded-full shadow-sm absolute right-1"></div>
+                </button>
+            </div>
+
+            <div class="pt-2">
+                <button class="text-red-600 font-medium text-sm hover:underline">Log Out</button>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

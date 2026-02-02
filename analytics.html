@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics - Global Health Statistics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar-sticky">
+        <div class="max-w-7xl mx-auto px-4 h-16 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 text-blue-600 font-bold text-xl">
+                <i data-lucide="activity"></i> <span>HealthStats</span>
+            </a>
+            <div class="hidden md:flex space-x-8 font-medium text-sm">
+                <a href="index.html" class="nav-link">Dashboard</a>
+                <a href="reports.html" class="nav-link">Reports</a>
+                <a href="analytics.html" class="nav-link active" style="color: #2563eb;">Analytics</a>
+                <a href="settings.html" class="nav-link">Settings</a>
+            </div>
+            <button onclick="exportData()" class="btn-primary flex items-center gap-2 text-sm">
+                <i data-lucide="download" class="w-4 h-4"></i> Export Data
+            </button>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-4 py-8">
+        <h1 class="text-3xl font-bold text-slate-800 mb-8">Advanced Analytics</h1>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="card">
+                <h3 class="text-lg font-bold mb-6">Global Disease Distribution</h3>
+                <div class="chart-wrapper">
+                    <canvas id="pieChart"></canvas>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3 class="text-lg font-bold mb-6">Infrastructure Readiness</h3>
+                <div class="chart-wrapper">
+                    <canvas id="radarChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
